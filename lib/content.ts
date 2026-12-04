@@ -99,10 +99,10 @@ export const experience = [
       "Automated Jira/Confluence release-note generation with a Node.js sync tool and GitLab CI, opening reviewable merge requests that keep publication under human approval.",
       "Implemented permission-controlled Django bulk workflows for client-secret rotation and API-key updates, delivered across UAT and production.",
       "Resolved a certificate-related integration outage, validating the fix in test and production, and replaced a removed Jira v2 search endpoint with a v3 Enhanced JQL client; investigated incidents across Kubernetes logs, OpenSearch/Kibana and PostgreSQL.",
-      "Designed and validated a two-flow Atlassian Rovo/Jira triage automation with evidence-precedence rules and missing-data detection, and converted 31 fragmented knowledge sources into a governed, review-ready Confluence migration package.",
-      "Handled recurring certificate creation and renewal requests for internal and partner systems, and authored an mTLS renewal and rollback runbook covering CSR signing and Kubernetes secret replacement.",
-      "Built a Bruno-based Partner API reference (access, identification, signing, payment) and deployed it to staging for review.",
-      "Troubleshot Kubernetes logging components, including Fluent Bit, Elasticsearch and Kibana, and documented resource tuning and recovery procedures.",
+      "Designed and validated a two-flow Atlassian Rovo/Jira triage automation with evidence-precedence rules and missing-data detection, and prepared a review-ready Confluence knowledge-base migration package.",
+      "Handled recurring certificate creation and renewal requests for internal and partner systems, and authored an mTLS renewal and rollback runbook.",
+      "Built a Bruno proof of concept for migrating partner API documentation from Postman and deployed it to staging for review.",
+      "Set up a Kubernetes logging stack (Fluent Bit, Elasticsearch, Kibana) with Helm and k9s for an integration that had no central logging, and tested it in operation.",
     ],
   },
   {
@@ -119,7 +119,7 @@ export const experience = [
     role: "IT Working Student",
     company: "WOW Tech Europe GmbH (Lovehoney Group)",
     location: "Berlin, DE",
-    period: "Aug 2021 – Feb 2023",
+    period: "Aug 2021 – Mar 2023",
     details: [
       "Automated and documented company-wide processes across HR, ITSM and identity-management tools with scripting and Microsoft Power Automate cloud flows.",
       "Administered Microsoft Azure and Microsoft 365 with advanced PowerShell scripting; provided 1st–3rd level support and on-/offboarding.",
@@ -147,7 +147,7 @@ export const education = [
     qualification: "Studies in Statistics (not completed)",
     institution: "Technical Institute of Statistics",
     location: "Damascus, Syria",
-    period: "2011 – 2014",
+    period: "2011 – 2015",
     note: "2 of 4 semesters completed",
   },
 ];
