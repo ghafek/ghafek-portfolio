@@ -147,7 +147,7 @@ export const education = [
     qualification: "Studies in Statistics (not completed)",
     institution: "Technical Institute of Statistics",
     location: "Damascus, Syria",
-    period: "2011 – 2015",
+    period: "2011 – 2014",
     note: "2 of 4 semesters completed",
   },
 ];
